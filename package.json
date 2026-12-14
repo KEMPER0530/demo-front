@@ -21,7 +21,7 @@
     "wrap-ansi": "10.0.2"
   },
   "devDependencies": {
-    "sass": "^1.108.2"
+    "sass": "^1.109.0"
   },
   "resolutions": {
     "string-width": "9.0.0",
