@@ -2021,10 +2021,10 @@ ansi-regex@^6.2.2:
   resolved "https://registry.npmjs.org/ansi-regex/-/ansi-regex-6.4.0.tgz#69093d6436d30dbb9b04fe7bdcbcfe16c697d8a1"
   integrity sha512-KzTVk2tCWAHtYrvvvaP8bJKJq2pVinhLcGEQdtLIYPbmNGNyYe8QwNaTUYQp2J7/vIsUKt5QCqAfUkYyG9DkOw==
 
-ansi-styles@^6.2.3:
-  version "6.2.3"
-  resolved "https://registry.npmjs.org/ansi-styles/-/ansi-styles-6.2.3.tgz#c044d5dcc521a076413472597a1acb1f103c4041"
-  integrity sha512-4Dj6M28JB+oAH8kFkTLUo+a2jwOFkuqb3yucU0CANcRRUbxS0cP0nZYCGjcc3BNXwRIsUVmDGgzawme7zvJHvg==
+ansi-styles@^7.0.0:
+  version "7.0.0"
+  resolved "https://registry.yarnpkg.com/ansi-styles/-/ansi-styles-7.0.0.tgz#859089a725560e235a41fecde8999196df6c78c0"
+  integrity sha512-kKvt3m4uwzqL0wlkPd09CmljPJGOZZ4D0fP65sqFSvPkMRKhNi+74MgIJ5QxE6SxqB4t4KyUFGg8+n5zjo6hew==
 
 ansis@^4.3.0:
   version "4.4.0"
@@ -4347,7 +4347,7 @@ streamx@^2.12.5, streamx@^2.25.0, streamx@^2.28.1:
     fast-fifo "^1.3.2"
     text-decoder "^1.1.0"
 
-string-width@9.0.0, string-width@^7.2.0, string-width@^8.2.0, string-width@^8.2.1:
+string-width@9.0.0, string-width@^7.2.0, string-width@^8.2.1, string-width@^9.0.0:
   version "9.0.0"
   resolved "https://registry.npmjs.org/string-width/-/string-width-9.0.0.tgz#c73ae65bd89657fcfbd05e3e6f80c5d801a8e6d5"
   integrity sha512-2MOboAIRIszVGZVPA2Zqwj0ujd0o+xAZ5y2ft4OcD4kuVQ4phZxq0Sv7YTY8yaDA2CSMXch1EWTkJw+tTJZTzA==
@@ -4908,13 +4908,13 @@ which@^6.0.1:
   dependencies:
     isexe "^4.0.0"
 
-wrap-ansi@10.0.2, wrap-ansi@^9.0.0:
-  version "10.0.2"
-  resolved "https://registry.npmjs.org/wrap-ansi/-/wrap-ansi-10.0.2.tgz#92f8f14b014136d034389a8700d6ce3df79c65d5"
-  integrity sha512-6OLRNZqRntVGBm26ghZ5eZhCuWWyOkRCSn8XsOIuq5stpCE/tjLbdozd93naILZig0lmD8ANfRwnhn0DLeXGlg==
+wrap-ansi@11.0.0, wrap-ansi@^9.0.0:
+  version "11.0.0"
+  resolved "https://registry.yarnpkg.com/wrap-ansi/-/wrap-ansi-11.0.0.tgz#874bdf10544f8e580f032259fe4139e96fda0bab"
+  integrity sha512-lhEX8rzE7NDwQTeWYNfmjkLjHboETVPTSwyILt8pJ6gYumUOGyTubEHoExHfM5tVd+WG34HYTeW2AGYdNdRkUQ==
   dependencies:
-    ansi-styles "^6.2.3"
-    string-width "^8.2.0"
+    ansi-styles "^7.0.0"
+    string-width "^9.0.0"
 
 ws@^8.22.0:
   version "8.22.0"
